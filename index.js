@@ -1,9 +1,3 @@
-// Al ejecutar en Node no usamos index.html que cargaría objects.js, así que lo importamos aquí.
-// En el navegador estas lineas no se ejecutan: los objetos ya llegan como globales por el HTML.
-if (typeof require !== "undefined") {
-    Object.assign(globalThis, require("./JS/objects.js"));
-}
-
 //1. objeto Coche con las propiedades marca, modelo y matricula
 const Coche = {
     marca: "opel",
@@ -38,7 +32,7 @@ const Perro = {
         console.log("Woof!");
     },
     popo: function () {
-        return Math.ceil(Math.random() * 3);
+        return Math.random() * 3;
     }
 };
 console.log("4. Perro =", Perro);
